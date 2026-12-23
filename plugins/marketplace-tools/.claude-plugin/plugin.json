@@ -1,0 +1,6 @@
+{
+  "name": "marketplace-tools",
+  "description": "Salva neste marketplace as skills e agentes criados em projetos e chats.",
+  "author": { "name": "Eder" },
+  "license": "MIT"
+}

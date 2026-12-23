@@ -1,0 +1,17 @@
+{
+  "name": "eder-plugins",
+  "description": "Skills e agentes criados por Eder para o Claude Code",
+  "owner": { "name": "Eder" },
+  "plugins": [
+    {
+      "name": "python-science-framework",
+      "source": "./plugins/python-science-framework",
+      "description": "Cria a base de um pacote Python científico: API, ferramentas de linha de comando, testes, documentação e notebooks."
+    },
+    {
+      "name": "marketplace-tools",
+      "source": "./plugins/marketplace-tools",
+      "description": "Salva neste marketplace as skills e agentes criados em projetos e chats."
+    }
+  ]
+}

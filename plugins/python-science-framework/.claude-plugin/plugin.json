@@ -1,0 +1,6 @@
+{
+  "name": "python-science-framework",
+  "description": "Cria a base de um pacote Python científico: API, ferramentas de linha de comando, testes, documentação e notebooks.",
+  "author": { "name": "Eder" },
+  "license": "MIT"
+}
